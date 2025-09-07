@@ -1,0 +1,203 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+
+}
+header {
+    background: #666;
+    color: #fff;
+    padding: 0px 30px;
+}
+.logo{
+    font-size: 50px;
+    color: #1976d2;
+}
+.logo :hover{
+    color: #ceb009;
+}
+.peter img{
+    width: 600px;
+    height: 700px;
+    margin-left: auto;
+    float: right;
+    margin-top: -200px;
+}
+.peter img :hover{
+    color: #e206ab;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 30px;
+    margin: 14px;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+.nav-links li {
+    margin: 0 10px;
+}
+.nav-links li :hover{
+    color: #ec0e97;
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+    margin: 14px;
+    font-size: 20px;
+    font-weight: 200;
+}
+.nav-links a:hover {
+    color: #e206ab;
+}
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+.accueil{
+    color: white;
+    background-color: #666;
+    font-size: 20px;
+    padding: 53px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-decoration: solid;
+    margin-bottom: auto;
+    font-size: 50px;
+}
+.accueil img{
+    width: 300px;
+    margin: right;
+    left: 0;
+    top: 0;
+}
+.apropos{
+    color: white;
+    background-color: rgb(18, 158, 201);
+    padding: 200px;
+    font-size: 30px;
+    font-style: italic;
+    text-align: center;
+
+}
+.section ul{
+    list-style-type: none;
+}
+.section {
+    padding: 60px 200px;
+    text-align: center;
+    font-size: 2rem;
+    list-style-type: none;
+}
+.section img{
+    width: 5px;
+    height: 4x;
+    float: right;
+    margin-right: 0px;
+    padding-top: 0%;
+    border-radius: 0dv
+}
+h6 :hover{
+  font-size: 50px;
+  font-weight: bold; 
+}
+.Annee{
+    background-color: #666;
+    color: #ceb009;
+    padding: 50px;
+    text-align: center;
+    justify-content: space-between;
+    display:flex;
+    margin: 0px;
+}
+.annee :hover{
+    color: #ec0e97;
+}
+.projets-grid {
+    display: inline-block;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+.card {
+    background: #f4f4f4;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}
+form input, form textarea, form button {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+form button {
+    background: #2196f3;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+form button:hover {
+    background: #1976d2;
+}
+#formMessage {
+    margin-top: 10px;
+    color: green;
+}
+
+footer {
+    background: #151118;
+    color: rgba(22, 172, 209, 0.288);
+    text-align: center;
+    padding: 55px 0;
+    font-size: 30px;
+}
+.footer {
+    float: left;
+    justify-content: center;
+    font-size: 30px;
+    
+}
+.footer item{
+    float:none ;
+    font-size: 30px;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        text-align: center;
+        background: #0f66d6;
+        position: absolute;
+        top: 50px;
+        right: 0;
+        width: 200px;
+    }
+    .nav-links li {
+        margin: 15px 0;
+    }
+    .menu-toggle {
+        display: block;
+    }
+}
+.p {
+    float: right;
+    font-size: 30px;
+    color: #0f66d6;
+}

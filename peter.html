@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>peter dev</title>
+    <link rel="stylesheet" href="peter.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Peter Dev</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#sport">Activités sportives</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        </nav>
+        <img src="images.jpg" alt="Mon portfolio">
+        <div class="peter">
+            <img src="peter.jpg" alt="peter">
+
+        </div>
+    </header>
+
+    <section id="accueil" class="accueil">
+        <div class="accueil">
+        </div>
+        <h6>bienvenu,</h6>
+        <p> Je suis Peter GNASSOUNOU, développeur web et mobile passionné par le code et l’innovation.</p>
+    </section>
+
+    <section id="apropos" class="apropos">
+        <h8>À propos de Moi</h8>
+        <p>Bonjour ! je suis Peter GNASSOUNOU, developpeur web full-stack responsable de Peter Dev et  </p>
+        <p>créateur de contenu a porté éducatif</p>
+        <p>Je suis passionné par création des solutions web  innovantes et éfficaces</p>
+        <div class="Annee">
+            <p>3+<br>contact</p>
+            <p>6+<br>projets</p>
+            <p>+10<br>competences</p>
+            <p>7+<br>hobbies</p>
+        </div>
+    </section>
+
+    <section id="competences" class="section">
+        <h2>Compétences</h2>
+        <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Développement mobile (Flutter, React Native)</li>
+            <li>Backend : Node.js, PHP</li>
+            <li>Bases de données : MySQL, MongoDB</li>
+        </ul>
+    </section>
+
+    <section id="projets" class="section">
+        <h2>Projets</h2>
+        <div class="projets-grid">
+            <div class="card">creer des sites web interactifs et responsives</div>
+            <div class="card">développer des applications mobiles</div>
+            <div class="card">mettre en place des API</div>
+        </div>
+    </section>
+
+    <section id="hobbies" class="section">
+        <h2>Hobbies</h2>
+        <p>Lecture, jeux vidéo, voyage, musique.</p>
+    </section>
+
+    <section id="sport" class="section">
+        <h2>Activités sportives</h2>
+        <p>Football, natation, randonnée.</p>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Formulaire de demande d'information</h2>
+        <form id="contactForm">
+            <label for="name">Nom :</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" required>
+
+            <label for="message">Message :</label>
+            <textarea id="message" rows="4" required></textarea>
+
+            <button type="submit">Envoyer</button>
+        </form>
+        <p id="formMessage"></p>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer">
+                <h3>Adresse</h3>
+                <p>Téléphone : +22893625535</p>
+                <p>Email : <a href="mailto:sevipierre2@gmail.com">sevipierre2@gmail.com</a></p>
+            </div>
+            <div class="footer-item">
+                <h3>suivez moi</h3>
+                <ul>
+                    <li><a href="htts://www.Instagram.com/Peter_GNASSOUNOU" target="_blank">Instagram</a></li>
+                    <li><a href="https://www.LinkedIn.com/Peter_GNASSOUNOU" target="_blank">LinkedIn</a></li>
+                </ul>
+            </div>
+            <div class="p">
+                <p>&copy; 2025 - Peter Dev, tous droit reservé</p>
+
+            </div>
+    </footer>
+
+    <script src="peter.js"></script>
+</body>
+
+</html>
